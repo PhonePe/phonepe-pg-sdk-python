@@ -13,12 +13,15 @@
 # limitations under the License.
 
 import hashlib
+import hmac
 
 
 def is_callback_valid(username: str, password: str, response_header: str) -> bool:
     to_hash_string = f"{username}:{password}"
     sha256hash = str(hashlib.sha256(to_hash_string.encode()).hexdigest())
-    return sha256hash == response_header
+    if not isinstance(response_header, str):
+        return False
+    return hmac.compare_digest(sha256hash, response_header)
 
 
 def calculate_hash(*args, **kwargs):
