@@ -25,4 +25,4 @@ SANDBOX_OAUTH_BASE_URL = "https://api-preprod.phonepe.com/apis/pg-sandbox"
 
 # Event ingestion constants
 PROD_EVENT_INGESTION_BASE_URL = "https://api.phonepe.com/apis/pg-ingestion"
-SANDBOX_EVENT_INGESTION_BASE_URL = "http://locahost"
+SANDBOX_EVENT_INGESTION_BASE_URL = "https://api-preprod.phonepe.com/apis/pg-sandbox"
