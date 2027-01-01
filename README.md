@@ -28,8 +28,9 @@ pip install phonepe-pg-sdk-python
 
 ## Quick start
 
-To get your keys, please visit the Merchant Onboarding of PhonePe PG: [Merchant Onboarding](https://developer.phonepe.com/v1/docs/merchant-onboarding)
-You will need three things to get started: `client-id`, `client-secret` and `client-version`.
+If you are new to PhonePe PG, follow the [Business Dashboard registration and login guide](https://developer.phonepe.com/docs/business-dashboard/register-and-login).
+For existing merchants, open [Developer Settings — API Keys](https://business.phonepe.com/dashboard/developer-settings/api-keys) in the PhonePe Business Dashboard. You will need your PG v2 `client-id`, `client-secret` and `client-version` for the environment you intend to use.
+If you do not have the required credentials, contact your PhonePe integration team. See the [Python SDK initialization guide](https://developer.phonepe.com/payment-gateway/backend-sdk/python-be-sdk/sdk-reference-python/class-initialization) for the required parameters.
 
 Create an instance of the `StandardCheckoutClient` class:
 
